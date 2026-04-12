@@ -33,12 +33,12 @@ const AddProduct = () => {
             alert('error')
         }
     }
-    const handelChange = (e) => {
-        const { name, value } = e.target
-        setProduct({
-            ...product, [name]: value
-        })
-    }
+    // const handelChange = (e) => {
+    //     const { name, value } = e.target
+    //     setProduct({
+    //         ...product, [name]: value
+    //     })
+    // }
 
     return (
         <div className='flex  flex-col justify-center items-center h-screen p-5'>

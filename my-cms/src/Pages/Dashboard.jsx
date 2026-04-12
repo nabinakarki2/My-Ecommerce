@@ -8,10 +8,10 @@ const Dashboard = () => {
         <div className="bg-gray-50 w-full p-4">
 
             <div className='text-gray-500 m-5 text-sm'>
-                <div>
+                {/* <div>
                     <h1 className='font-bold text-black text-xl'>Dashboard</h1>
                     <p>Manage your store's dashboard and data.</p>
-                </div>
+                </div> */}
 
                 <div className="flex    mt-5 gap-5 font-semibold">
                     <div className="flex flex-col p-5 w-full sm:w-1/3 gap-2 bg-white h-48 border border-gray-200 rounded-md">

@@ -30,7 +30,7 @@ const Sidebar = () => {
                 setActive('Orders'); navigate('/order')
             }} className={`flex items-center gap-2 cursor-pointer rounded-md p-3 transition-all duration-200 ease-in ${active === 'Orders' ? 'bg-black text-white' : 'bg-white text-gray-500'}`}>
                 <CiShoppingCart />
-                <h1>Orders</h1>
+                {/* <h1>Orders</h1> */}
             </div>
 
         </div>

@@ -16,10 +16,10 @@ const EditProduct = () => {
       imageurl: ""
     }
   );
-  const fetchData = async () => {
-    const res = await axios.get(`${API}/product/${id}`)
-    setEdit(res.data[0])
-  }
+  // const fetchData = async () => {
+  //   const res = await axios.get(`${API}/product/${id}`)
+  //   setEdit(res.data[0])
+  // }
 
   useEffect(() => {
     fetchData()
