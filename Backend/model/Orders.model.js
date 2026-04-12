@@ -1,14 +1,14 @@
 const DB = require("../config/DB");
 
 class OrderModel {
-  // static async findAll() {
-  //   const [orders] = await DB.query(`
-  //           SELECT * FROM orders
-  //           JOIN userdetails ON orders.user_id = userdetails.id
-  //            JOIN productdetail p ON orders.product_id = p.id
-  //       `);
-  //   return orders;
-  // }
+  static async findAll() {
+    const [orders] = await DB.query(`
+            SELECT * FROM orders 
+            JOIN userdetails ON orders.user_id = userdetails.id 
+             JOIN productdetail p ON orders.product_id = p.id
+        `);
+    return orders;
+  }
 
   static async findByUserId(user_id) {
     const [orders] = await DB.query(
