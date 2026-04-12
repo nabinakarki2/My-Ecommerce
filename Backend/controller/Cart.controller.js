@@ -3,11 +3,11 @@ exports.getOrder = async (req, res) => {
   const order = await CartModel.findAll();
   res.json(order);
 };
-exports.getOneOrder = async (req, res) => {
-  const id = req.params.id;
-  const order = await CartModel.findById(id);
-  res.json(order);
-};
+// exports.getOneOrder = async (req, res) => {
+//   const id = req.params.id;
+//   const order = await CartModel.findById(id);
+//   res.json(order);
+// };
 
 exports.postOrder = async (req, res) => {
   const { user_id, product_id, quantity } = req.body;

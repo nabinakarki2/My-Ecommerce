@@ -7,11 +7,11 @@ exports.getUser = async (req, res) => {
   const user = await Usermodel.findAll();
   res.json(user);
 };
-exports.getOneuser = async (req, res) => {
-  const id = req.params.id;
-  const user = await Usermodel.findOne(id);
-  res.json(user);
-};
+// exports.getOneuser = async (req, res) => {
+//   const id = req.params.id;
+//   const user = await Usermodel.findOne(id);
+//   res.json(user);
+// };
 exports.createUser = async (req, res) => {
   await body("fullname")
     .exists({ checkFalsy: true })

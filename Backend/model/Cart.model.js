@@ -1,12 +1,12 @@
 const DB = require("../config/DB");
 class CartModel {
-  static async findAll() {
-    const [product] = await DB.query(
-      `select * from cart  join userdetails  on
-       cart.user_id=userdetails.id join productdetail p on cart.product_id=p.id `,
-    );
-    return product;
-  }
+  // static async findAll() {
+  //   const [product] = await DB.query(
+  //     `select * from cart  join userdetails  on
+  //      cart.user_id=userdetails.id join productdetail p on cart.product_id=p.id `,
+  //   );
+  //   return product;
+  // }
   static async findById(user_id) {
     const [product] = await DB.query(
       `

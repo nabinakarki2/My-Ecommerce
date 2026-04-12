@@ -11,10 +11,10 @@ exports.postproduct = async (req, res) => {
   );
   res.json(product);
 };
-exports.getproduct = async (req, res) => {
-  const product = await ProductModel.findAll();
-  res.json(product);
-};
+// exports.getproduct = async (req, res) => {
+//   const product = await ProductModel.findAll();
+//   res.json(product);
+// };
 
 exports.getsingleproduct = async (req, res) => {
   const id = req.params.id;

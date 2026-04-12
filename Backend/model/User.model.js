@@ -4,10 +4,10 @@ class UserModel {
     const [data] = await DB.query(`select * from userdetails`);
     return data;
   }
-  static async findOne(id) {
-    const [data] = await DB.query(`select * from userdetails where id=${id}`);
-    return data;
-  }
+  // static async findOne(id) {
+  //   const [data] = await DB.query(`select * from userdetails where id=${id}`);
+  //   return data;
+  // }
   static async create(fullname, email, password) {
     const [data] = await DB.query(
       `insert into userdetails (fullname,email,password) values(?,?,?)`,
