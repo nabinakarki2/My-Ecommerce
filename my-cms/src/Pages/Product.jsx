@@ -47,8 +47,8 @@ const Product = () => {
                         <th >Description</th>
                         <th  >Category</th>
                         <th >Price</th>
-                        {/* <th >Rating</th>
-                        <th >Action</th> */}
+                        <th >Rating</th>
+                        <th >Action</th>
 
                     </tr>
                 </thead>
